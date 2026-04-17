@@ -1,0 +1,44 @@
+{
+  "name": "sts sauce",
+  "subtitle": "A source for all of my apps",
+  "description": "Welcome to my source! Here you'll find all of my apps.",
+  "iconURL": "https://i.imgur.com/pqIZoZo.jpeg",
+  "website": "https://altstudio.app",
+  "patreonURL": "https://patreon.com/altstudio",
+  "tintColor": "#6156e2",
+  "featuredApps": [
+    "com.humblebundle.slaythespire"
+  ],
+  "headerURL": "https://i.imgur.com/nhHq9ly.png",
+  "apps": [
+    {
+      "name": "Slay the Spire",
+      "bundleIdentifier": "com.humblebundle.slaythespire",
+      "marketplaceID": "",
+      "developerName": "Example Developer",
+      "subtitle": "An awesome app.",
+      "localizedDescription": "This is an awesome app only available on AltStore.",
+      "iconURL": "https://image.api.playstation.com/cdn/EP3717/CUSA15338_00/Sn5xbNutqfQdWYIjbeCIN0bwTJOV7UPG.png",
+      "tintColor": "#804030",
+      "category": "other",
+      "screenshots": [],
+      "versions": [
+        {
+          "version": "2.2.3",
+          "date": "2026-04-17T13:34:00+07:00",
+          "localizedDescription": "",
+          "downloadURL": "https://drive.usercontent.google.com/download?id=1FaKt6L33BPSh_dYy34abqxKySuVGrnc8&export=download&authuser=0",
+          "size": 425000000,
+          "buildVersion": null,
+          "minOSVersion": null
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "patreon": {}
+    }
+  ],
+  "news": []
+}
